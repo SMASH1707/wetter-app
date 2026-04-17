@@ -1,0 +1,22 @@
+version: "1.0"
+app:
+  id: "gpx-weather-route-analyzer"
+  name: "GPX Route Weather Analyzer"
+  description: >
+    Lädt eine GPX-Route aus Link oder Datei, fragt Startzeit/Datum und
+    Durchschnittsgeschwindigkeit ab und berechnet daraus das Wetter entlang
+    des Routenverlaufs aus mehreren Vorhersagequellen.
+  locale: "de-DE"
+  timezone_mode: "route_start_local"
+  units:
+    distance: "km"
+    speed: "kmh"
+    temperature: "C"
+    wind_speed: "kmh"
+    precipitation: "mm"
+    pressure: "hPa"
+
+ui:
+  mode: "interactive"
+
+# (gekürzt – volle Version identisch zur zuvor erzeugten YAML)
